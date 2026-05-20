@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+
+venv/
+.venv/
+
+.idea/
+.vscode/
+
+results/*.tmp
+results/*_test.csv
+results/smoke_results.csv
+results/seed_test.csv
+results/time_test.csv
+results/limit_test.csv
